@@ -1,0 +1,15 @@
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\bin\Debug\net10.0\9 do-while.exe
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\bin\Debug\net10.0\9 do-while.deps.json
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\bin\Debug\net10.0\9 do-while.runtimeconfig.json
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\bin\Debug\net10.0\9 do-while.dll
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\bin\Debug\net10.0\9 do-while.pdb
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\obj\Debug\net10.0\9 do-while.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\obj\Debug\net10.0\9 do-while.AssemblyInfoInputs.cache
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\obj\Debug\net10.0\9 do-while.AssemblyInfo.cs
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\obj\Debug\net10.0\9 do-while.csproj.CoreCompileInputs.cache
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\obj\Debug\net10.0\9 do-while.sourcelink.json
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\obj\Debug\net10.0\9 do-while.dll
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\obj\Debug\net10.0\refint\9 do-while.dll
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\obj\Debug\net10.0\9 do-while.pdb
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\obj\Debug\net10.0\9 do-while.genruntimeconfig.cache
+C:\Users\Diana Sofia Chay\Documents\Actividad 16\9 do-while\9 do-while\obj\Debug\net10.0\ref\9 do-while.dll
